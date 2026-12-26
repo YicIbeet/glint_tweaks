@@ -1,0 +1,52 @@
+{
+  "mod_id": "glint_tweaks",
+  "dir_name": "glint_tweaks",
+  "display_name": "Enchantment Glint Tweaks",
+  "display_name_zh": "附魔光效调整",
+  "version": "1.0.0",
+  "license": "MIT",
+  "package_suffix": "1.18.2",
+  "dependencies": {
+    "minecraft": "[1.18.2,1.19)",
+    "forge": "[40.3.11,41)"
+  },
+  "github": {
+    "owner": "YicIbeet",
+    "repo": "glint_tweaks",
+    "branch": "1.18.2"
+  },
+  "jar": "build/libs/glint_tweaks-1.0.0.jar",
+  "summary": [
+    "纯客户端：把 1.19.4+ 原版的 Glint Speed / Glint Strength 两个设置移植到 Minecraft 1.18.2。",
+    "Video Settings 与 Accessibility Options 各出现两条 0–1 滑条，默认值 0.5 / 0.75，与 1.21.1 一致；滑条显示百分比。",
+    "两个值存在 options.txt 的 glintSpeed / glintStrength 键，重启后保留；不改其他选项行。",
+    "客户端 Mixin 修改附魔光效流动速度（随时间矩阵）与强度（GlintAlpha）；所有物品与实体/盔甲光效共用。",
+    "1.0.0 正式版：离线自检 51/51（纯数学 14/14），Minecraft 1.18.2 / Forge 40.3.11 实机确认设置界面、options.txt 持久化与速度/强度符合预期；纯客户端，服务端不需要安装。"
+  ],
+  "include": [
+    "build/libs/glint_tweaks-1.0.0.jar",
+    "docs_release/安装说明.md"
+  ],
+  "scan": {
+    "forbidden_in_text_files": [
+      "C:\\Users",
+      "1.18.2Forge40.3.11",
+      "MCW",
+      "ForgeTest",
+      "TODO",
+      "阶段",
+      "Phase",
+      "test_offline",
+      "make_release",
+      "docs_release"
+    ],
+    "forbidden_in_jar_entries": [
+      "probes/",
+      "testconfig/",
+      "tools/",
+      "backup/",
+      "dist/"
+    ],
+    "note": "jar 只包含 class / META-INF / pack.mcmeta / mixin 配置 / 语言 / 7 套 glint 着色器覆盖；文本扫描覆盖随包的安装说明与生成的 版本信息.md。"
+  }
+}

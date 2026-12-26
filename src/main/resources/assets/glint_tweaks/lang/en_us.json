@@ -1,0 +1,6 @@
+{
+  "options.glintSpeed": "Glint Speed",
+  "options.glintSpeed.tooltip": "Controls how fast the visual glint shimmers across enchanted items.",
+  "options.glintStrength": "Glint Strength",
+  "options.glintStrength.tooltip": "Controls how transparent the visual glint is on enchanted items."
+}

@@ -1,0 +1,6 @@
+{
+  "options.glintSpeed": "附魔光效闪烁速度",
+  "options.glintSpeed.tooltip": "控制附魔物品光效的闪动速度。",
+  "options.glintStrength": "附魔光效闪烁强度",
+  "options.glintStrength.tooltip": "控制附魔物品光效的透明程度。"
+}
